@@ -8,27 +8,6 @@
 - [Projections](#projections)
 - [Live Stream](#live-stream)
 
-
-## Behaviours
-- [Defining Behaviors](#defining-behaviors)
-- [Implementing Behaviors](#implementing-behaviors)
-
-### Defining Behaviors
-*Explain what behaviors are and how they are defined.*
-
-### Implementing Behaviors
-*Guide on how to implement custom behaviors.*
-
-## Aggregators
-- [Concept](#concept)
-- [Implementing Aggregators](#implementing-aggregators)
-
-### Concept
-*Explanation of the concept of aggregators in event sourcing.*
-
-### Implementing Aggregators
-*Instructions on how to implement custom aggregators.*
-
 ## Rules
 - [Overview](#overview)
 - [Defining Rules](#defining-rules)
