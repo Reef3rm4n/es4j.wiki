@@ -1,4 +1,3 @@
-## Configuration
 - [Overview](#overview)
 - [Database Setup](#database-setup)
 - [Event Store Configuration](#event-store-configuration)
