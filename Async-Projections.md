@@ -5,8 +5,8 @@
 ### Concept
 *Explanation of the concept of projections in event sourcing.*
 
-### Creating Projections
+### Creating
 *Instructions on how to create projections.*
 
-### Managing Projections
+### Managing
 *Information on how to manage and maintain projections.*
