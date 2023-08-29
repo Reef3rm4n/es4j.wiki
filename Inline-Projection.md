@@ -3,10 +3,10 @@
 - [Consuming Live Stream](#consuming-live-stream)
 
 ### Introduction
-*Explanation of the live stream feature.*
+*Explanation of inline projection feature.*
 
-### Setting Up Live Stream
+### Setting Up
 *Instructions on how to set up live streaming.*
 
-### Consuming Live Stream
+### Consuming
 *Details on how to consume live stream data.*
